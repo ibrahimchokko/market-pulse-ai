@@ -1,0 +1,183 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "token": "",
+    "allowed_origins": []
+  },
+  "mt5": {
+    "path": "",
+    "login": 0,
+    "password": "",
+    "server": "",
+    "symbol_suffix": "auto",
+    "symbol_aliases": {}
+  },
+  "bot": {
+    "start_armed": false,
+    "dry_run": true,
+    "allow_live": false,
+    "magic": 7317000,
+    "deviation_points": 20,
+    "kill_scope": "all"
+  },
+  "risk": {
+    "max_positions": 8,
+    "daily_loss_pct": 10.0,
+    "max_spread_points": 35,
+    "daily_target_pct": 1.5,
+    "max_trades_day": 0,
+    "max_loss_streak": 0,
+    "news_blackout_min": 30,
+    "spread_limits": {
+      "XAUUSD": 60
+    },
+    "breakeven_r": 1.0,
+    "max_spread_risk_pct": 15
+  },
+  "crypto": {
+    "leverage": 5,
+    "remember_keys": true
+  },
+  "watchlist": [
+    "EURUSD",
+    "XAUUSD",
+    "GBPUSD",
+    "BTCUSD"
+  ],
+  "strategies": {
+    "trend": {
+      "enabled": true,
+      "risk": 0.5,
+      "timeframe": "M5",
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "XAUUSD",
+        "USDJPY"
+      ],
+      "rr": 2.0,
+      "sl_atr": 1.5,
+      "htf": "H1",
+      "htf_filter": true,
+      "sessions_utc": [
+        [
+          7,
+          17
+        ]
+      ],
+      "max_hold_bars": 36
+    },
+    "breakout": {
+      "enabled": true,
+      "risk": 0.75,
+      "timeframe": "M5",
+      "symbols": [
+        "XAUUSD",
+        "GBPUSD",
+        "BTCUSD"
+      ],
+      "rr": 2.0,
+      "sl_atr": 1.5,
+      "htf": "H1",
+      "htf_filter": true,
+      "sessions_utc": [
+        [
+          7,
+          17
+        ]
+      ],
+      "max_hold_bars": 24
+    },
+    "newsfade": {
+      "enabled": false,
+      "risk": 0.25,
+      "timeframe": "M5",
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      "rr": 2.0,
+      "max_hold_bars": 12
+    },
+    "smc": {
+      "enabled": false,
+      "risk": 0.5,
+      "timeframe": "M5",
+      "htf": "H1",
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "XAUUSD"
+      ],
+      "require_sweep": true,
+      "min_rr": 2.0,
+      "killzones_utc": [
+        [
+          7,
+          10
+        ],
+        [
+          12,
+          15
+        ]
+      ],
+      "max_event_age_bars": 36,
+      "max_hold_bars": 36
+    },
+    "scalper": {
+      "enabled": true,
+      "risk": 0.2,
+      "timeframe": "M5",
+      "symbols": [
+        "XAUUSD"
+      ],
+      "rr": 2.0,
+      "sl_atr": 1.5,
+      "max_open": 5,
+      "max_hold_bars": 24,
+      "sessions_utc": [],
+      "htf_filter": false
+    }
+  },
+  "fundamental_bias": {
+    "USD": 0,
+    "EUR": 0,
+    "GBP": 0,
+    "JPY": 0,
+    "XAU": 0,
+    "BTC": 0
+  },
+  "policy_rates": {},
+  "cot": {
+    "codes": {
+      "EUR": "099741",
+      "GBP": "096742",
+      "JPY": "097741",
+      "CHF": "092741",
+      "CAD": "090741",
+      "AUD": "232741",
+      "NZD": "112741",
+      "USD": "098662",
+      "XAU": "088691",
+      "XAG": "084691",
+      "BTC": "133741"
+    }
+  },
+  "retail": {
+    "myfxbook_email": "",
+    "myfxbook_password": "",
+    "refresh_sec": 1200
+  },
+  "news": {
+    "calendar_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+    "calendar_refresh_sec": 1800,
+    "rss": [
+      "https://www.fxstreet.com/rss/news",
+      "https://www.investing.com/rss/news_1.rss"
+    ],
+    "refresh_sec": 120
+  },
+  "history_days": 30
+}
